@@ -1,0 +1,75 @@
+% This must be in the first 5 lines to tell arXiv to use pdfLaTeX, which is strongly recommended.
+\pdfoutput=1
+% In particular, the hyperref package requires pdfLaTeX in order to break URLs across lines.
+
+\documentclass[11pt]{article}
+\usepackage[final]{acl}
+\usepackage{times}
+\usepackage{latexsym}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{microtype}
+\usepackage{inconsolata}
+\usepackage{graphicx}
+
+\title{Fact-Checking via Evidence Retrieval and Claim Verification}
+
+\author{Group 108 \\
+    Group Name \\\And
+    Jiaqi He \\
+  \texttt{1566418} \\\And
+  Di Wu \\
+  \texttt{1208784} \\\And
+  Chao Hung Huang \\
+  \texttt{1713394} \\}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+This paper presents a two-stage fact-checking system designed to verify claims based on associated evidence. In the first stage, evidence sentences relevant to a given claim are retrieved based on semantic similarity. In the second stage, a language model predicts whether the retrieved evidence supports, refutes, or provides insufficient information about the claim. We train and tune our models on a provided dataset, and finally predict labels for the unseen test set.
+\end{abstract}
+
+\section{Introduction}
+
+Fact-checking is essential for combating misinformation. Automatic fact-checking typically involves two main challenges: identifying evidence relevant to a claim and assessing the relationship between the evidence and the claim. In this project, we propose a modular two-stage approach, focusing separately on evidence retrieval and claim verification.
+
+\section{Approach}
+
+\subsection{Stage 1: Evidence Retrieval}
+Given a claim, we retrieve the top-k most relevant evidence sentences using semantic similarity. We utilize a pre-trained sentence embedding model, such as xxxxxx, to encode claims and evidence passages. xxxxxx similarity scores are used to rank the evidences.
+
+\subsection{Stage 2: Claim Verification}
+The retrieved evidence sentences are paired with the corresponding claim to form input instances. We fine-tune pre-trained xxxxx models to predict one of three labels: \texttt{SUPPORTS}, \texttt{REFUTES}, or \texttt{NOT ENOUGH INFO}.
+
+\subsection{Training and Tuning}
+We train our models on the training set and tune hyperparameters based on development set performance. After tuning, we retrain on the combined train and development sets to maximize the training data available before predicting labels for the test set.
+
+\section{Experiments}
+
+\subsection*{Experimental Details}
+\begin{itemize}
+    \item Sentence embeddings: Model name (e.g., \texttt{xxxxxx})
+    \item Verifier model: Model name (e.g., \texttt{xxxxxxx})
+    \item Training setup: Optimizer, learning rate, batch size, number of epochs
+    \item Hardware specifications
+\end{itemize}
+
+
+\section{Results}
+
+xxxxxxxxxxxxxxxxxxxx
+
+\section{Conclusion}
+We proposed a modular two-stage fact-checking pipeline involving evidence retrieval and claim verification. Future work may involve improving retrieval quality through better dense retrievers and leveraging multi-evidence reasoning models.
+
+\section*{Team Contributions}
+xxxxxxx
+
+% Custom bibliography entries only
+\bibliography{custom}
+
+xxxxxxx~\cite{dummy2025}.
+
+
+\end{document}
