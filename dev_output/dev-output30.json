@@ -1,0 +1,1542 @@
+{
+  "claim-752": {
+    "claim_label": "NOT_ENOUGH_INFO",
+    "evidences": [
+      "evidence-67732",
+      "evidence-1050894",
+      "evidence-723533",
+      "evidence-692196",
+      "evidence-250017"
+    ]
+  },
+  "claim-375": {
+    "claim_label": "NOT_ENOUGH_INFO",
+    "evidences": [
+      "evidence-1182416",
+      "evidence-1092497",
+      "evidence-422964",
+      "evidence-430393",
+      "evidence-855820"
+    ]
+  },
+  "claim-1266": {
+    "claim_label": "SUPPORTS",
+    "evidences": [
+      "evidence-694262",
+      "evidence-527805",
+      "evidence-937622",
+      "evidence-459999",
+      "evidence-802686"
+    ]
+  },
+  "claim-871": {
+    "claim_label": "NOT_ENOUGH_INFO",
+    "evidences": [
+      "evidence-472751",
+      "evidence-745642",
+      "evidence-856375",
+      "evidence-641043",
+      "evidence-818689"
+    ]
+  },
+  "claim-2164": {
+    "claim_label": "REFUTES",
+    "evidences": [
+      "evidence-264761",
+      "evidence-52981",
+      "evidence-44751",
+      "evidence-640229",
+      "evidence-691825"
+    ]
+  },
+  "claim-1607": {
+    "claim_label": "NOT_ENOUGH_INFO",
+    "evidences": [
+      "evidence-1050099",
+      "evidence-578065",
+      "evidence-714864",
+      "evidence-805335",
+      "evidence-100018"
+    ]
+  },
+  "claim-761": {
+    "claim_label": "NOT_ENOUGH_INFO",
+    "evidences": [
+      "evidence-1129386",
+      "evidence-773994",
+      "evidence-103650",
+      "evidence-625922",
+      "evidence-822068"
+    ]
+  },
+  "claim-1718": {
+    "claim_label": "SUPPORTS",
+    "evidences": [
+      "evidence-1119853",
+      "evidence-698376",
+      "evidence-590326",
+      "evidence-398548",
+      "evidence-937622"
+    ]
+  },
+  "claim-1273": {
+    "claim_label": "SUPPORTS",
+    "evidences": [
+      "evidence-789848",
+      "evidence-1182164",
+      "evidence-252920",
+      "evidence-107843",
+      "evidence-1005339"
+    ]
+  },
+  "claim-1786": {
+    "claim_label": "REFUTES",
+    "evidences": [
+      "evidence-91026",
+      "evidence-321341",
+      "evidence-52744",
+      "evidence-313483",
+      "evidence-1064740"
+    ]
+  },
+  "claim-2796": {
+    "claim_label": "SUPPORTS",
+    "evidences": [
+      "evidence-604296",
+      "evidence-977792",
+      "evidence-400911",
+      "evidence-238365",
+      "evidence-374532"
+    ]
+  },
+  "claim-2580": {
+    "claim_label": "DISPUTED",
+    "evidences": [
+      "evidence-208053",
+      "evidence-425667",
+      "evidence-15399",
+      "evidence-186411",
+      "evidence-91099"
+    ]
+  },
+  "claim-1219": {
+    "claim_label": "SUPPORTS",
+    "evidences": [
+      "evidence-894521",
+      "evidence-797505",
+      "evidence-975870",
+      "evidence-665226",
+      "evidence-1088478"
+    ]
+  },
+  "claim-75": {
+    "claim_label": "SUPPORTS",
+    "evidences": [
+      "evidence-1186875",
+      "evidence-421870",
+      "evidence-539221",
+      "evidence-707408",
+      "evidence-646466"
+    ]
+  },
+  "claim-2813": {
+    "claim_label": "DISPUTED",
+    "evidences": [
+      "evidence-526818",
+      "evidence-158204",
+      "evidence-223619",
+      "evidence-779966",
+      "evidence-848463"
+    ]
+  },
+  "claim-2335": {
+    "claim_label": "NOT_ENOUGH_INFO",
+    "evidences": [
+      "evidence-1007525",
+      "evidence-442589",
+      "evidence-487707",
+      "evidence-724455",
+      "evidence-875373"
+    ]
+  },
+  "claim-161": {
+    "claim_label": "SUPPORTS",
+    "evidences": [
+      "evidence-169769",
+      "evidence-1022509",
+      "evidence-2462",
+      "evidence-115287",
+      "evidence-1102598"
+    ]
+  },
+  "claim-2243": {
+    "claim_label": "SUPPORTS",
+    "evidences": [
+      "evidence-592601",
+      "evidence-714864",
+      "evidence-758799",
+      "evidence-985452",
+      "evidence-779734"
+    ]
+  },
+  "claim-1256": {
+    "claim_label": "DISPUTED",
+    "evidences": [
+      "evidence-586254",
+      "evidence-957020",
+      "evidence-482196",
+      "evidence-1125244",
+      "evidence-373203"
+    ]
+  },
+  "claim-506": {
+    "claim_label": "NOT_ENOUGH_INFO",
+    "evidences": [
+      "evidence-488270",
+      "evidence-510347",
+      "evidence-64777",
+      "evidence-222883",
+      "evidence-558741"
+    ]
+  },
+  "claim-369": {
+    "claim_label": "SUPPORTS",
+    "evidences": [
+      "evidence-411817",
+      "evidence-1020001",
+      "evidence-374084",
+      "evidence-964861",
+      "evidence-123917"
+    ]
+  },
+  "claim-2184": {
+    "claim_label": "SUPPORTS",
+    "evidences": [
+      "evidence-894734",
+      "evidence-882011",
+      "evidence-196041",
+      "evidence-320996",
+      "evidence-129871"
+    ]
+  },
+  "claim-1057": {
+    "claim_label": "SUPPORTS",
+    "evidences": [
+      "evidence-754329",
+      "evidence-1174820",
+      "evidence-75640",
+      "evidence-69294",
+      "evidence-497085"
+    ]
+  },
+  "claim-104": {
+    "claim_label": "SUPPORTS",
+    "evidences": [
+      "evidence-178206",
+      "evidence-100461",
+      "evidence-100018",
+      "evidence-364767",
+      "evidence-548766"
+    ]
+  },
+  "claim-1975": {
+    "claim_label": "NOT_ENOUGH_INFO",
+    "evidences": [
+      "evidence-137421",
+      "evidence-932693",
+      "evidence-1130523",
+      "evidence-1067022",
+      "evidence-1074729"
+    ]
+  },
+  "claim-139": {
+    "claim_label": "SUPPORTS",
+    "evidences": [
+      "evidence-308708",
+      "evidence-761188",
+      "evidence-301662",
+      "evidence-876332",
+      "evidence-1066292"
+    ]
+  },
+  "claim-2062": {
+    "claim_label": "SUPPORTS",
+    "evidences": [
+      "evidence-1001780",
+      "evidence-287752",
+      "evidence-457045",
+      "evidence-13434",
+      "evidence-1115033"
+    ]
+  },
+  "claim-1160": {
+    "claim_label": "SUPPORTS",
+    "evidences": [
+      "evidence-1205623",
+      "evidence-753346",
+      "evidence-1161640",
+      "evidence-1172880",
+      "evidence-361694"
+    ]
+  },
+  "claim-2679": {
+    "claim_label": "NOT_ENOUGH_INFO",
+    "evidences": [
+      "evidence-1078744",
+      "evidence-951599",
+      "evidence-291872",
+      "evidence-731175",
+      "evidence-902582"
+    ]
+  },
+  "claim-2662": {
+    "claim_label": "REFUTES",
+    "evidences": [
+      "evidence-551522",
+      "evidence-247672",
+      "evidence-342507",
+      "evidence-450316",
+      "evidence-157943"
+    ]
+  },
+  "claim-1490": {
+    "claim_label": "SUPPORTS",
+    "evidences": [
+      "evidence-551522",
+      "evidence-648764",
+      "evidence-1018042",
+      "evidence-247672",
+      "evidence-1190705"
+    ]
+  },
+  "claim-2768": {
+    "claim_label": "SUPPORTS",
+    "evidences": [
+      "evidence-594740",
+      "evidence-333748",
+      "evidence-1145248",
+      "evidence-1195587",
+      "evidence-637803"
+    ]
+  },
+  "claim-2168": {
+    "claim_label": "SUPPORTS",
+    "evidences": [
+      "evidence-41418",
+      "evidence-1174708",
+      "evidence-1028610",
+      "evidence-342078",
+      "evidence-387450"
+    ]
+  },
+  "claim-785": {
+    "claim_label": "NOT_ENOUGH_INFO",
+    "evidences": [
+      "evidence-725436",
+      "evidence-241943",
+      "evidence-812311",
+      "evidence-1032971",
+      "evidence-1122793"
+    ]
+  },
+  "claim-2426": {
+    "claim_label": "REFUTES",
+    "evidences": [
+      "evidence-185243",
+      "evidence-260744",
+      "evidence-1142444",
+      "evidence-1086865",
+      "evidence-453529"
+    ]
+  },
+  "claim-1292": {
+    "claim_label": "NOT_ENOUGH_INFO",
+    "evidences": [
+      "evidence-708859",
+      "evidence-592842",
+      "evidence-148195",
+      "evidence-696409",
+      "evidence-104688"
+    ]
+  },
+  "claim-993": {
+    "claim_label": "SUPPORTS",
+    "evidences": [
+      "evidence-1108581",
+      "evidence-627319",
+      "evidence-497518",
+      "evidence-365963",
+      "evidence-325988"
+    ]
+  },
+  "claim-2593": {
+    "claim_label": "REFUTES",
+    "evidences": [
+      "evidence-1124123",
+      "evidence-280204",
+      "evidence-913486",
+      "evidence-1168648",
+      "evidence-980959"
+    ]
+  },
+  "claim-1567": {
+    "claim_label": "REFUTES",
+    "evidences": [
+      "evidence-913626",
+      "evidence-936703",
+      "evidence-1082452",
+      "evidence-372013",
+      "evidence-1115102"
+    ]
+  },
+  "claim-1834": {
+    "claim_label": "SUPPORTS",
+    "evidences": [
+      "evidence-1161423",
+      "evidence-173323",
+      "evidence-584709",
+      "evidence-21801",
+      "evidence-37768"
+    ]
+  },
+  "claim-856": {
+    "claim_label": "NOT_ENOUGH_INFO",
+    "evidences": [
+      "evidence-917371",
+      "evidence-130662",
+      "evidence-787192",
+      "evidence-1173399",
+      "evidence-296093"
+    ]
+  },
+  "claim-540": {
+    "claim_label": "SUPPORTS",
+    "evidences": [
+      "evidence-698828",
+      "evidence-529985",
+      "evidence-433225",
+      "evidence-1199499",
+      "evidence-1048366"
+    ]
+  },
+  "claim-757": {
+    "claim_label": "DISPUTED",
+    "evidences": [
+      "evidence-1182416",
+      "evidence-415619",
+      "evidence-961338",
+      "evidence-1195032",
+      "evidence-14364"
+    ]
+  },
+  "claim-1407": {
+    "claim_label": "NOT_ENOUGH_INFO",
+    "evidences": [
+      "evidence-69578",
+      "evidence-464435",
+      "evidence-680860",
+      "evidence-287550",
+      "evidence-442052"
+    ]
+  },
+  "claim-3070": {
+    "claim_label": "NOT_ENOUGH_INFO",
+    "evidences": [
+      "evidence-1119540",
+      "evidence-279166",
+      "evidence-420894",
+      "evidence-222747",
+      "evidence-1050732"
+    ]
+  },
+  "claim-1745": {
+    "claim_label": "NOT_ENOUGH_INFO",
+    "evidences": [
+      "evidence-1174708",
+      "evidence-598168",
+      "evidence-435792",
+      "evidence-1082452",
+      "evidence-1052408"
+    ]
+  },
+  "claim-1515": {
+    "claim_label": "NOT_ENOUGH_INFO",
+    "evidences": [
+      "evidence-1088556",
+      "evidence-820847",
+      "evidence-729613",
+      "evidence-1170",
+      "evidence-64048"
+    ]
+  },
+  "claim-1519": {
+    "claim_label": "SUPPORTS",
+    "evidences": [
+      "evidence-629358",
+      "evidence-338219",
+      "evidence-87345",
+      "evidence-251634",
+      "evidence-423643"
+    ]
+  },
+  "claim-3069": {
+    "claim_label": "SUPPORTS",
+    "evidences": [
+      "evidence-269919",
+      "evidence-605550",
+      "evidence-299025",
+      "evidence-452577",
+      "evidence-423643"
+    ]
+  },
+  "claim-677": {
+    "claim_label": "NOT_ENOUGH_INFO",
+    "evidences": [
+      "evidence-230516",
+      "evidence-143188",
+      "evidence-53692",
+      "evidence-1195362",
+      "evidence-846959"
+    ]
+  },
+  "claim-765": {
+    "claim_label": "SUPPORTS",
+    "evidences": [
+      "evidence-939493",
+      "evidence-611005",
+      "evidence-315589",
+      "evidence-325870",
+      "evidence-580681"
+    ]
+  },
+  "claim-2275": {
+    "claim_label": "SUPPORTS",
+    "evidences": [
+      "evidence-85031",
+      "evidence-1066292",
+      "evidence-1017680",
+      "evidence-1093648",
+      "evidence-754084"
+    ]
+  },
+  "claim-1113": {
+    "claim_label": "SUPPORTS",
+    "evidences": [
+      "evidence-459315",
+      "evidence-427299",
+      "evidence-921243",
+      "evidence-1109126",
+      "evidence-459011"
+    ]
+  },
+  "claim-2611": {
+    "claim_label": "SUPPORTS",
+    "evidences": [
+      "evidence-356854",
+      "evidence-620559",
+      "evidence-1105988",
+      "evidence-1205623",
+      "evidence-1104389"
+    ]
+  },
+  "claim-2060": {
+    "claim_label": "SUPPORTS",
+    "evidences": [
+      "evidence-105536",
+      "evidence-110432",
+      "evidence-972696",
+      "evidence-1187712",
+      "evidence-211912"
+    ]
+  },
+  "claim-2326": {
+    "claim_label": "SUPPORTS",
+    "evidences": [
+      "evidence-956029",
+      "evidence-1017927",
+      "evidence-738340",
+      "evidence-776091",
+      "evidence-1070837"
+    ]
+  },
+  "claim-1087": {
+    "claim_label": "NOT_ENOUGH_INFO",
+    "evidences": [
+      "evidence-494851",
+      "evidence-1088556",
+      "evidence-729613",
+      "evidence-382930",
+      "evidence-368241"
+    ]
+  },
+  "claim-2867": {
+    "claim_label": "SUPPORTS",
+    "evidences": [
+      "evidence-392",
+      "evidence-69025",
+      "evidence-1091064",
+      "evidence-1130523",
+      "evidence-913019"
+    ]
+  },
+  "claim-2300": {
+    "claim_label": "NOT_ENOUGH_INFO",
+    "evidences": [
+      "evidence-1053558",
+      "evidence-967332",
+      "evidence-1125495",
+      "evidence-512170",
+      "evidence-51215"
+    ]
+  },
+  "claim-2250": {
+    "claim_label": "REFUTES",
+    "evidences": [
+      "evidence-616168",
+      "evidence-223619",
+      "evidence-84454",
+      "evidence-1074729",
+      "evidence-278454"
+    ]
+  },
+  "claim-2429": {
+    "claim_label": "REFUTES",
+    "evidences": [
+      "evidence-262827",
+      "evidence-936703",
+      "evidence-83937",
+      "evidence-448749",
+      "evidence-35720"
+    ]
+  },
+  "claim-3051": {
+    "claim_label": "DISPUTED",
+    "evidences": [
+      "evidence-889101",
+      "evidence-1014706",
+      "evidence-714675",
+      "evidence-232927",
+      "evidence-870141"
+    ]
+  },
+  "claim-1549": {
+    "claim_label": "REFUTES",
+    "evidences": [
+      "evidence-844486",
+      "evidence-835623",
+      "evidence-1070085",
+      "evidence-958457",
+      "evidence-1105168"
+    ]
+  },
+  "claim-261": {
+    "claim_label": "NOT_ENOUGH_INFO",
+    "evidences": [
+      "evidence-332770",
+      "evidence-112875",
+      "evidence-712740",
+      "evidence-974202",
+      "evidence-610739"
+    ]
+  },
+  "claim-2230": {
+    "claim_label": "DISPUTED",
+    "evidences": [
+      "evidence-728645",
+      "evidence-106742",
+      "evidence-825580",
+      "evidence-815913",
+      "evidence-797505"
+    ]
+  },
+  "claim-2579": {
+    "claim_label": "REFUTES",
+    "evidences": [
+      "evidence-662931",
+      "evidence-406857",
+      "evidence-816190",
+      "evidence-1153657",
+      "evidence-962456"
+    ]
+  },
+  "claim-1416": {
+    "claim_label": "SUPPORTS",
+    "evidences": [
+      "evidence-408089",
+      "evidence-121500",
+      "evidence-169769",
+      "evidence-1154195",
+      "evidence-1088298"
+    ]
+  },
+  "claim-2497": {
+    "claim_label": "NOT_ENOUGH_INFO",
+    "evidences": [
+      "evidence-117389",
+      "evidence-792583",
+      "evidence-213305",
+      "evidence-739365",
+      "evidence-1008399"
+    ]
+  },
+  "claim-811": {
+    "claim_label": "SUPPORTS",
+    "evidences": [
+      "evidence-760798",
+      "evidence-211912",
+      "evidence-327152",
+      "evidence-959844",
+      "evidence-277435"
+    ]
+  },
+  "claim-1896": {
+    "claim_label": "NOT_ENOUGH_INFO",
+    "evidences": [
+      "evidence-130992",
+      "evidence-584052",
+      "evidence-54924",
+      "evidence-511779",
+      "evidence-711638"
+    ]
+  },
+  "claim-2819": {
+    "claim_label": "NOT_ENOUGH_INFO",
+    "evidences": [
+      "evidence-124062",
+      "evidence-363528",
+      "evidence-856239",
+      "evidence-5724",
+      "evidence-323097"
+    ]
+  },
+  "claim-2643": {
+    "claim_label": "SUPPORTS",
+    "evidences": [
+      "evidence-224185",
+      "evidence-464939",
+      "evidence-736392",
+      "evidence-1016696",
+      "evidence-205577"
+    ]
+  },
+  "claim-1775": {
+    "claim_label": "SUPPORTS",
+    "evidences": [
+      "evidence-1018575",
+      "evidence-1043526",
+      "evidence-1018829",
+      "evidence-500249",
+      "evidence-791159"
+    ]
+  },
+  "claim-316": {
+    "claim_label": "DISPUTED",
+    "evidences": [
+      "evidence-178505",
+      "evidence-980959",
+      "evidence-368241",
+      "evidence-762715",
+      "evidence-677910"
+    ]
+  },
+  "claim-896": {
+    "claim_label": "SUPPORTS",
+    "evidences": [
+      "evidence-248009",
+      "evidence-1171424",
+      "evidence-1089698",
+      "evidence-534239",
+      "evidence-123016"
+    ]
+  },
+  "claim-331": {
+    "claim_label": "NOT_ENOUGH_INFO",
+    "evidences": [
+      "evidence-1013521",
+      "evidence-698376",
+      "evidence-847689",
+      "evidence-741671",
+      "evidence-971999"
+    ]
+  },
+  "claim-2574": {
+    "claim_label": "SUPPORTS",
+    "evidences": [
+      "evidence-580567",
+      "evidence-369389",
+      "evidence-386380",
+      "evidence-513559",
+      "evidence-1133657"
+    ]
+  },
+  "claim-342": {
+    "claim_label": "SUPPORTS",
+    "evidences": [
+      "evidence-593737",
+      "evidence-100145",
+      "evidence-631826",
+      "evidence-177696",
+      "evidence-1005889"
+    ]
+  },
+  "claim-2034": {
+    "claim_label": "REFUTES",
+    "evidences": [
+      "evidence-354829",
+      "evidence-1150148",
+      "evidence-378444",
+      "evidence-1085447",
+      "evidence-920160"
+    ]
+  },
+  "claim-578": {
+    "claim_label": "SUPPORTS",
+    "evidences": [
+      "evidence-130492",
+      "evidence-509654",
+      "evidence-258034",
+      "evidence-416007",
+      "evidence-1147532"
+    ]
+  },
+  "claim-976": {
+    "claim_label": "NOT_ENOUGH_INFO",
+    "evidences": [
+      "evidence-250673",
+      "evidence-1196631",
+      "evidence-604577",
+      "evidence-1086488",
+      "evidence-317698"
+    ]
+  },
+  "claim-1097": {
+    "claim_label": "REFUTES",
+    "evidences": [
+      "evidence-1192268",
+      "evidence-894100",
+      "evidence-358086",
+      "evidence-892616",
+      "evidence-858968"
+    ]
+  },
+  "claim-609": {
+    "claim_label": "SUPPORTS",
+    "evidences": [
+      "evidence-442866",
+      "evidence-1182723",
+      "evidence-142817",
+      "evidence-99465",
+      "evidence-446599"
+    ]
+  },
+  "claim-173": {
+    "claim_label": "REFUTES",
+    "evidences": [
+      "evidence-1206410",
+      "evidence-1089452",
+      "evidence-738542",
+      "evidence-599105",
+      "evidence-1092497"
+    ]
+  },
+  "claim-1222": {
+    "claim_label": "SUPPORTS",
+    "evidences": [
+      "evidence-1040612",
+      "evidence-173281",
+      "evidence-1056186",
+      "evidence-1022509",
+      "evidence-1066768"
+    ]
+  },
+  "claim-2441": {
+    "claim_label": "NOT_ENOUGH_INFO",
+    "evidences": [
+      "evidence-217521",
+      "evidence-461050",
+      "evidence-233437",
+      "evidence-1201952",
+      "evidence-435808"
+    ]
+  },
+  "claim-756": {
+    "claim_label": "DISPUTED",
+    "evidences": [
+      "evidence-22230",
+      "evidence-229230",
+      "evidence-415619",
+      "evidence-242835",
+      "evidence-838518"
+    ]
+  },
+  "claim-2577": {
+    "claim_label": "NOT_ENOUGH_INFO",
+    "evidences": [
+      "evidence-575649",
+      "evidence-754191",
+      "evidence-369389",
+      "evidence-1001116",
+      "evidence-608016"
+    ]
+  },
+  "claim-2890": {
+    "claim_label": "NOT_ENOUGH_INFO",
+    "evidences": [
+      "evidence-285150",
+      "evidence-1144500",
+      "evidence-1185883",
+      "evidence-516058",
+      "evidence-297323"
+    ]
+  },
+  "claim-2478": {
+    "claim_label": "SUPPORTS",
+    "evidences": [
+      "evidence-1117254",
+      "evidence-448171",
+      "evidence-760332",
+      "evidence-699108",
+      "evidence-1179217"
+    ]
+  },
+  "claim-2399": {
+    "claim_label": "SUPPORTS",
+    "evidences": [
+      "evidence-647121",
+      "evidence-1047395",
+      "evidence-622781",
+      "evidence-202388",
+      "evidence-886469"
+    ]
+  },
+  "claim-3091": {
+    "claim_label": "NOT_ENOUGH_INFO",
+    "evidences": [
+      "evidence-964047",
+      "evidence-228006",
+      "evidence-26359",
+      "evidence-488000",
+      "evidence-57888"
+    ]
+  },
+  "claim-141": {
+    "claim_label": "NOT_ENOUGH_INFO",
+    "evidences": [
+      "evidence-51845",
+      "evidence-1025353",
+      "evidence-905673",
+      "evidence-619262",
+      "evidence-955061"
+    ]
+  },
+  "claim-1933": {
+    "claim_label": "NOT_ENOUGH_INFO",
+    "evidences": [
+      "evidence-423215",
+      "evidence-574489",
+      "evidence-101963",
+      "evidence-380361",
+      "evidence-562327"
+    ]
+  },
+  "claim-1689": {
+    "claim_label": "REFUTES",
+    "evidences": [
+      "evidence-208863",
+      "evidence-269791",
+      "evidence-1182056",
+      "evidence-1155515",
+      "evidence-1178290"
+    ]
+  },
+  "claim-443": {
+    "claim_label": "REFUTES",
+    "evidences": [
+      "evidence-100394",
+      "evidence-510034",
+      "evidence-774592",
+      "evidence-850174",
+      "evidence-309746"
+    ]
+  },
+  "claim-2037": {
+    "claim_label": "NOT_ENOUGH_INFO",
+    "evidences": [
+      "evidence-868516",
+      "evidence-348360",
+      "evidence-127486",
+      "evidence-47947",
+      "evidence-440664"
+    ]
+  },
+  "claim-1734": {
+    "claim_label": "NOT_ENOUGH_INFO",
+    "evidences": [
+      "evidence-1010285",
+      "evidence-1138009",
+      "evidence-1194346",
+      "evidence-114465",
+      "evidence-886863"
+    ]
+  },
+  "claim-2093": {
+    "claim_label": "SUPPORTS",
+    "evidences": [
+      "evidence-743065",
+      "evidence-1033485",
+      "evidence-831545",
+      "evidence-452150",
+      "evidence-1050099"
+    ]
+  },
+  "claim-1400": {
+    "claim_label": "REFUTES",
+    "evidences": [
+      "evidence-905992",
+      "evidence-829219",
+      "evidence-752013",
+      "evidence-1057699",
+      "evidence-95249"
+    ]
+  },
+  "claim-1638": {
+    "claim_label": "NOT_ENOUGH_INFO",
+    "evidences": [
+      "evidence-842114",
+      "evidence-410700",
+      "evidence-1016625",
+      "evidence-196453",
+      "evidence-47605"
+    ]
+  },
+  "claim-3075": {
+    "claim_label": "SUPPORTS",
+    "evidences": [
+      "evidence-851031",
+      "evidence-59240",
+      "evidence-599281",
+      "evidence-1056186",
+      "evidence-906956"
+    ]
+  },
+  "claim-38": {
+    "claim_label": "DISPUTED",
+    "evidences": [
+      "evidence-739706",
+      "evidence-851031",
+      "evidence-771238",
+      "evidence-1158976",
+      "evidence-368145"
+    ]
+  },
+  "claim-1643": {
+    "claim_label": "SUPPORTS",
+    "evidences": [
+      "evidence-544253",
+      "evidence-539110",
+      "evidence-431919",
+      "evidence-1127734",
+      "evidence-652403"
+    ]
+  },
+  "claim-1259": {
+    "claim_label": "SUPPORTS",
+    "evidences": [
+      "evidence-926240",
+      "evidence-393334",
+      "evidence-280519",
+      "evidence-658407",
+      "evidence-1108870"
+    ]
+  },
+  "claim-1605": {
+    "claim_label": "REFUTES",
+    "evidences": [
+      "evidence-636423",
+      "evidence-74778",
+      "evidence-121500",
+      "evidence-988277",
+      "evidence-599281"
+    ]
+  },
+  "claim-1711": {
+    "claim_label": "DISPUTED",
+    "evidences": [
+      "evidence-377592",
+      "evidence-1159499",
+      "evidence-1004521",
+      "evidence-268112",
+      "evidence-891739"
+    ]
+  },
+  "claim-2236": {
+    "claim_label": "SUPPORTS",
+    "evidences": [
+      "evidence-976285",
+      "evidence-493616",
+      "evidence-816472",
+      "evidence-448411",
+      "evidence-1055320"
+    ]
+  },
+  "claim-1040": {
+    "claim_label": "NOT_ENOUGH_INFO",
+    "evidences": [
+      "evidence-972570",
+      "evidence-1107482",
+      "evidence-398982",
+      "evidence-1137996",
+      "evidence-1180097"
+    ]
+  },
+  "claim-392": {
+    "claim_label": "REFUTES",
+    "evidences": [
+      "evidence-268745",
+      "evidence-396628",
+      "evidence-724010",
+      "evidence-508420",
+      "evidence-655717"
+    ]
+  },
+  "claim-368": {
+    "claim_label": "DISPUTED",
+    "evidences": [
+      "evidence-948375",
+      "evidence-594005",
+      "evidence-988909",
+      "evidence-153898",
+      "evidence-1035716"
+    ]
+  },
+  "claim-559": {
+    "claim_label": "SUPPORTS",
+    "evidences": [
+      "evidence-1047048",
+      "evidence-574477",
+      "evidence-702736",
+      "evidence-148055",
+      "evidence-8822"
+    ]
+  },
+  "claim-2583": {
+    "claim_label": "NOT_ENOUGH_INFO",
+    "evidences": [
+      "evidence-1184683",
+      "evidence-376130",
+      "evidence-714864",
+      "evidence-1050099",
+      "evidence-1049076"
+    ]
+  },
+  "claim-2609": {
+    "claim_label": "REFUTES",
+    "evidences": [
+      "evidence-410087",
+      "evidence-801956",
+      "evidence-551522",
+      "evidence-279492",
+      "evidence-1104389"
+    ]
+  },
+  "claim-492": {
+    "claim_label": "DISPUTED",
+    "evidences": [
+      "evidence-332148",
+      "evidence-886906",
+      "evidence-202388",
+      "evidence-1179974",
+      "evidence-880901"
+    ]
+  },
+  "claim-1420": {
+    "claim_label": "SUPPORTS",
+    "evidences": [
+      "evidence-1062917",
+      "evidence-139165",
+      "evidence-470508",
+      "evidence-402137",
+      "evidence-597177"
+    ]
+  },
+  "claim-1089": {
+    "claim_label": "SUPPORTS",
+    "evidences": [
+      "evidence-1183711",
+      "evidence-265967",
+      "evidence-95039",
+      "evidence-631872",
+      "evidence-810957"
+    ]
+  },
+  "claim-1467": {
+    "claim_label": "NOT_ENOUGH_INFO",
+    "evidences": [
+      "evidence-488727",
+      "evidence-257475",
+      "evidence-1158606",
+      "evidence-956954",
+      "evidence-973268"
+    ]
+  },
+  "claim-444": {
+    "claim_label": "SUPPORTS",
+    "evidences": [
+      "evidence-889119",
+      "evidence-1190705",
+      "evidence-29224",
+      "evidence-454312",
+      "evidence-187502"
+    ]
+  },
+  "claim-803": {
+    "claim_label": "DISPUTED",
+    "evidences": [
+      "evidence-968233",
+      "evidence-584152",
+      "evidence-834757",
+      "evidence-794227",
+      "evidence-1150148"
+    ]
+  },
+  "claim-1668": {
+    "claim_label": "SUPPORTS",
+    "evidences": [
+      "evidence-29963",
+      "evidence-559069",
+      "evidence-1034941",
+      "evidence-589546",
+      "evidence-53596"
+    ]
+  },
+  "claim-742": {
+    "claim_label": "REFUTES",
+    "evidences": [
+      "evidence-133938",
+      "evidence-718136",
+      "evidence-963412",
+      "evidence-631053",
+      "evidence-1119729"
+    ]
+  },
+  "claim-846": {
+    "claim_label": "SUPPORTS",
+    "evidences": [
+      "evidence-1099844",
+      "evidence-421276",
+      "evidence-409873",
+      "evidence-310928",
+      "evidence-248795"
+    ]
+  },
+  "claim-2119": {
+    "claim_label": "NOT_ENOUGH_INFO",
+    "evidences": [
+      "evidence-127999",
+      "evidence-285600",
+      "evidence-122504",
+      "evidence-684895",
+      "evidence-364924"
+    ]
+  },
+  "claim-1167": {
+    "claim_label": "REFUTES",
+    "evidences": [
+      "evidence-908316",
+      "evidence-885836",
+      "evidence-1047356",
+      "evidence-540478",
+      "evidence-315148"
+    ]
+  },
+  "claim-623": {
+    "claim_label": "NOT_ENOUGH_INFO",
+    "evidences": [
+      "evidence-446509",
+      "evidence-29077",
+      "evidence-75509",
+      "evidence-171000",
+      "evidence-584943"
+    ]
+  },
+  "claim-2882": {
+    "claim_label": "SUPPORTS",
+    "evidences": [
+      "evidence-363958",
+      "evidence-167011",
+      "evidence-757938",
+      "evidence-163066",
+      "evidence-872829"
+    ]
+  },
+  "claim-1698": {
+    "claim_label": "DISPUTED",
+    "evidences": [
+      "evidence-503460",
+      "evidence-1094467",
+      "evidence-1007867",
+      "evidence-793124",
+      "evidence-98115"
+    ]
+  },
+  "claim-181": {
+    "claim_label": "NOT_ENOUGH_INFO",
+    "evidences": [
+      "evidence-575649",
+      "evidence-614574",
+      "evidence-114903",
+      "evidence-16835",
+      "evidence-237050"
+    ]
+  },
+  "claim-281": {
+    "claim_label": "DISPUTED",
+    "evidences": [
+      "evidence-1174955",
+      "evidence-1142444",
+      "evidence-846475",
+      "evidence-845856",
+      "evidence-932266"
+    ]
+  },
+  "claim-2809": {
+    "claim_label": "SUPPORTS",
+    "evidences": [
+      "evidence-27495",
+      "evidence-875252",
+      "evidence-762946",
+      "evidence-1020632",
+      "evidence-341070"
+    ]
+  },
+  "claim-1928": {
+    "claim_label": "DISPUTED",
+    "evidences": [
+      "evidence-529248",
+      "evidence-18368",
+      "evidence-175787",
+      "evidence-179554",
+      "evidence-262394"
+    ]
+  },
+  "claim-2787": {
+    "claim_label": "DISPUTED",
+    "evidences": [
+      "evidence-1049371",
+      "evidence-158204",
+      "evidence-210167",
+      "evidence-223619",
+      "evidence-16169"
+    ]
+  },
+  "claim-478": {
+    "claim_label": "NOT_ENOUGH_INFO",
+    "evidences": [
+      "evidence-930414",
+      "evidence-358595",
+      "evidence-598663",
+      "evidence-417856",
+      "evidence-1149728"
+    ]
+  },
+  "claim-988": {
+    "claim_label": "NOT_ENOUGH_INFO",
+    "evidences": [
+      "evidence-725565",
+      "evidence-881728",
+      "evidence-976406",
+      "evidence-1082487",
+      "evidence-209312"
+    ]
+  },
+  "claim-266": {
+    "claim_label": "NOT_ENOUGH_INFO",
+    "evidences": [
+      "evidence-794055",
+      "evidence-773017",
+      "evidence-785902",
+      "evidence-128328",
+      "evidence-64378"
+    ]
+  },
+  "claim-2282": {
+    "claim_label": "SUPPORTS",
+    "evidences": [
+      "evidence-725428",
+      "evidence-942779",
+      "evidence-947076",
+      "evidence-5928",
+      "evidence-742023"
+    ]
+  },
+  "claim-2895": {
+    "claim_label": "SUPPORTS",
+    "evidences": [
+      "evidence-812408",
+      "evidence-81511",
+      "evidence-487707",
+      "evidence-801623",
+      "evidence-302424"
+    ]
+  },
+  "claim-349": {
+    "claim_label": "REFUTES",
+    "evidences": [
+      "evidence-990320",
+      "evidence-410790",
+      "evidence-655299",
+      "evidence-976328",
+      "evidence-529570"
+    ]
+  },
+  "claim-2101": {
+    "claim_label": "DISPUTED",
+    "evidences": [
+      "evidence-208863",
+      "evidence-269791",
+      "evidence-1155515",
+      "evidence-1029618",
+      "evidence-207443"
+    ]
+  },
+  "claim-897": {
+    "claim_label": "REFUTES",
+    "evidences": [
+      "evidence-757232",
+      "evidence-976815",
+      "evidence-438627",
+      "evidence-955655",
+      "evidence-29876"
+    ]
+  },
+  "claim-3063": {
+    "claim_label": "NOT_ENOUGH_INFO",
+    "evidences": [
+      "evidence-35625",
+      "evidence-588917",
+      "evidence-846475",
+      "evidence-760798",
+      "evidence-691304"
+    ]
+  },
+  "claim-386": {
+    "claim_label": "REFUTES",
+    "evidences": [
+      "evidence-763336",
+      "evidence-693024",
+      "evidence-936836",
+      "evidence-1060245",
+      "evidence-667246"
+    ]
+  },
+  "claim-2691": {
+    "claim_label": "SUPPORTS",
+    "evidences": [
+      "evidence-1190716",
+      "evidence-1074121",
+      "evidence-885209",
+      "evidence-1162415",
+      "evidence-119592"
+    ]
+  },
+  "claim-530": {
+    "claim_label": "NOT_ENOUGH_INFO",
+    "evidences": [
+      "evidence-48256",
+      "evidence-67732",
+      "evidence-1050894",
+      "evidence-752597",
+      "evidence-976426"
+    ]
+  },
+  "claim-2979": {
+    "claim_label": "SUPPORTS",
+    "evidences": [
+      "evidence-986681",
+      "evidence-274044",
+      "evidence-481206",
+      "evidence-80853",
+      "evidence-844426"
+    ]
+  },
+  "claim-665": {
+    "claim_label": "NOT_ENOUGH_INFO",
+    "evidences": [
+      "evidence-578925",
+      "evidence-1105120",
+      "evidence-862997",
+      "evidence-565971",
+      "evidence-143437"
+    ]
+  },
+  "claim-199": {
+    "claim_label": "REFUTES",
+    "evidences": [
+      "evidence-453529",
+      "evidence-312748",
+      "evidence-488000",
+      "evidence-996318",
+      "evidence-255653"
+    ]
+  },
+  "claim-490": {
+    "claim_label": "SUPPORTS",
+    "evidences": [
+      "evidence-700280",
+      "evidence-41418",
+      "evidence-528929",
+      "evidence-378444",
+      "evidence-380933"
+    ]
+  },
+  "claim-2400": {
+    "claim_label": "REFUTES",
+    "evidences": [
+      "evidence-55991",
+      "evidence-1050099",
+      "evidence-530201",
+      "evidence-1200706",
+      "evidence-468321"
+    ]
+  },
+  "claim-204": {
+    "claim_label": "NOT_ENOUGH_INFO",
+    "evidences": [
+      "evidence-613135",
+      "evidence-657496",
+      "evidence-498380",
+      "evidence-203533",
+      "evidence-504449"
+    ]
+  },
+  "claim-1426": {
+    "claim_label": "NOT_ENOUGH_INFO",
+    "evidences": [
+      "evidence-580567",
+      "evidence-369389",
+      "evidence-1001116",
+      "evidence-386380",
+      "evidence-744921"
+    ]
+  },
+  "claim-698": {
+    "claim_label": "REFUTES",
+    "evidences": [
+      "evidence-366949",
+      "evidence-510347",
+      "evidence-488270",
+      "evidence-980959",
+      "evidence-529355"
+    ]
+  },
+  "claim-1021": {
+    "claim_label": "SUPPORTS",
+    "evidences": [
+      "evidence-608016",
+      "evidence-1001116",
+      "evidence-479580",
+      "evidence-542625",
+      "evidence-242575"
+    ]
+  }
+}
