@@ -1,0 +1,3 @@
+Evidence Retrieval F-score (F)    = 0.14931972789115644
+Claim Classification Accuracy (A) = 0.9805194805194806
+Harmonic Mean of F and A          = 0.2591712182286637
